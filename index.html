@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>All Global Holding — Infrastructure for Capital, Experiences and Digital Ownership</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========== TOP NAV ========== -->
+<nav class="nav">
+  <a href="index.html" class="nav-brand">
+    <span class="mark">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M3 4 L12 20 L21 4" stroke="url(#vg)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <defs><linearGradient id="vg" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#888"/></linearGradient></defs>
+      </svg>
+    </span>
+    <span>All Global Holding</span>
+  </a>
+  <div class="nav-links">
+    <a href="#ecosystem" data-i18n="nav.ecosystem">Ecosystem</a>
+    <a href="#manifesto" data-i18n="nav.manifesto">Manifesto</a>
+    <a href="#footer" data-i18n="nav.structure">Structure</a>
+  </div>
+  <div style="display:flex; gap:12px; align-items:center">
+    <div class="lang-toggle">
+      <button data-lang="en">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <a href="#" class="nav-cta" data-open-modal data-i18n="nav.access">Private Access</a>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<header class="hero">
+  <div class="hero-vignette"></div>
+  <div class="hero-eyebrow" data-i18n="hero.eyebrow">All Global Holding LLC · Est. MMXXV</div>
+  <div class="hero-v">
+    <img id="hero-img" src="assets/triangle-hero.jpg" alt="All Global Holding institutional mark" />
+  </div>
+
+  <!-- Hero image switcher (Tweak) -->
+  <div id="hero-switcher" style="position:fixed; bottom:24px; right:24px; z-index:60; display:flex; gap:8px; padding:8px; background:rgba(10,10,10,0.85); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.12); border-radius:999px;">
+    <button data-hero="assets/triangle-hero.jpg" title="Holding triangle" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);background:#000;cursor:pointer;padding:0;overflow:hidden">
+      <img src="assets/triangle-hero.jpg" style="width:100%;height:100%;object-fit:cover" alt="">
+    </button>
+    <button data-hero="assets/v-hero.jpg" title="V mark" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);background:#000;cursor:pointer;padding:0;overflow:hidden">
+      <img src="assets/v-hero.jpg" style="width:100%;height:100%;object-fit:cover" alt="">
+    </button>
+  </div>
+  <h1 class="serif" data-i18n="hero.title">All Global Holding</h1>
+  <p class="hero-sub" data-i18n="hero.sub">Infrastructure for Capital, Experiences and Digital Ownership</p>
+  <p class="hero-lede" data-i18n="hero.lede">An ecosystem designed to connect capital, technology, ownership and real-world experiences within a single architecture.</p>
+  <div class="hero-actions">
+    <a href="#ecosystem" class="btn btn-primary">
+      <span data-i18n="hero.explore">Explore Ecosystem</span>
+      <span class="arrow">→</span>
+    </a>
+    <a href="#" class="btn btn-ghost" data-open-modal>
+      <span data-i18n="hero.access">Private Access</span>
+    </a>
+  </div>
+  <div class="scroll-hint" data-i18n="hero.scroll">Scroll</div>
+</header>
+
+<!-- ========== VERTICALS ========== -->
+<section class="section" id="ecosystem">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="lhs">
+        <div class="eyebrow" data-i18n="verticals.eyebrow">The Ecosystem</div>
+        <h2 class="serif" data-i18n="verticals.title">Eight verticals. One operating architecture.</h2>
+      </div>
+      <div class="rhs" data-i18n="verticals.rhs">Each vertical operates independently and integrates by design — capital, ownership and experience as a continuous fabric.</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="verticals reveal">
+
+      <a class="vcard span-6" href="vertical.html?v=defi" style="--c: var(--c-defi)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">DeFi</span></h3>
+        <p data-i18n="verticals.cards.defi.desc">Digital money movement, wallet infrastructure and non-custodial capital control.</p>
+        <div class="meta">
+          <span>01 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+      <a class="vcard span-6" href="vertical.html?v=pay" style="--c: var(--c-pay)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">Pay</span></h3>
+        <p data-i18n="verticals.cards.pay.desc">Payments, collection systems and transactional architecture.</p>
+        <div class="meta">
+          <span>02 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+      <a class="vcard span-4" href="vertical.html?v=trust" style="--c: var(--c-trust)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">Trust</span></h3>
+        <p data-i18n="verticals.cards.trust.desc">Structures, legal architecture and protected ownership systems.</p>
+        <div class="meta">
+          <span>03 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+      <a class="vcard span-4" href="vertical.html?v=living" style="--c: var(--c-living)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">Living</span></h3>
+        <p data-i18n="verticals.cards.living.desc">Fractional ownership, real estate access and asset participation.</p>
+        <div class="meta">
+          <span>04 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+      <a class="vcard span-4" href="vertical.html?v=experiences" style="--c: var(--c-experiences)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">Experiences</span></h3>
+        <p data-i18n="verticals.cards.experiences.desc">Travel, hospitality, events and premium access experiences.</p>
+        <div class="meta">
+          <span>05 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+      <a class="vcard span-4" href="vertical.html?v=momentum" style="--c: var(--c-momentum)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">Momentum</span></h3>
+        <p data-i18n="verticals.cards.momentum.desc">AI app factory, SaaS systems and operational acceleration.</p>
+        <div class="meta">
+          <span>06 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+      <a class="vcard span-4" href="vertical.html?v=urmah" style="--c: var(--c-urmah)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">Úrmah</span></h3>
+        <p data-i18n="verticals.cards.urmah.desc">Tickets, production support and event operational structure.</p>
+        <div class="meta">
+          <span>07 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+      <a class="vcard span-4" href="vertical.html?v=trading" style="--c: var(--c-trading)">
+        <div class="ring"></div>
+        <div class="v-prefix">V—</div>
+        <h3 class="serif"><span class="accent">Trading</span></h3>
+        <p data-i18n="verticals.cards.trading.desc">AI-assisted trading systems and strategic capital execution.</p>
+        <div class="meta">
+          <span>08 / 08</span>
+          <span class="enter"><span data-i18n="verticals.enter">Enter</span> →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== MANIFESTO ========== -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto-bg"></div>
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="manifesto.eyebrow">Institutional Manifesto</span>
+      <blockquote class="serif">
+        <p data-i18n="manifesto.l1">We do not build products.</p>
+        <p class="accent" data-i18n="manifesto.l2">We build systems that produce control.</p>
+      </blockquote>
+
+      <div class="triplet">
+        <div>
+          <div class="label" data-i18n="manifesto.cap">Capital</div>
+          <span data-i18n="manifesto.capL">needs structure.</span>
+        </div>
+        <div>
+          <div class="label" data-i18n="manifesto.tec">Technology</div>
+          <span data-i18n="manifesto.tecL">needs execution.</span>
+        </div>
+        <div>
+          <div class="label" data-i18n="manifesto.tru">Trust</div>
+          <span data-i18n="manifesto.truL">needs architecture.</span>
+        </div>
+      </div>
+
+      <blockquote class="serif">
+        <p data-i18n="manifesto.close">All Global Holding exists where these three meet.</p>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-mark serif">All Global Holding</div>
+        <div class="foot-tag" data-i18n="footer.tag">A holding architecture for capital, technology and ownership — operating across eight institutional verticals.</div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.structure">Structure</h4>
+        <ul id="foot-structure"></ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.legal">Legal</h4>
+        <ul id="foot-legal"></ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.access">Access</h4>
+        <ul id="foot-access"></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="footer.copy">© MMXXVI All Global Holding LLC · Global Structure · All rights reserved.</span>
+      <span>Global · Institutional · Private</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== PRIVATE ACCESS MODAL ========== -->
+<div class="modal-backdrop" data-modal>
+  <div class="modal">
+    <button class="modal-close" data-close-modal aria-label="Close">×</button>
+    <div class="eyebrow" data-i18n="modal.eyebrow">Private Access</div>
+    <h3 class="serif" data-i18n="modal.title">By invitation only.</h3>
+    <p data-i18n="modal.body">Private Access opens institutional channels into the All Global Holding ecosystem — strategic capital, partnership architecture, and operational integration. Admission is reviewed by the Office of the Chairman.</p>
+    <div class="field">
+      <span data-i18n="modal.f1">Status</span>
+      <span data-i18n="modal.f1v">By invitation</span>
+    </div>
+    <div class="field">
+      <span data-i18n="modal.f2">Tier</span>
+      <span data-i18n="modal.f2v">Institutional / Strategic</span>
+    </div>
+    <div class="field">
+      <span data-i18n="modal.f3">Channel</span>
+      <span data-i18n="modal.f3v">Office of the Chairman</span>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-primary"><span data-i18n="modal.cta">Request Introduction</span> <span class="arrow">→</span></button>
+      <button class="btn btn-ghost" data-close-modal data-i18n="modal.cancel">Close</button>
+    </div>
+    <div class="pending" style="margin-top:24px" data-i18n="modal.pending">Reviewing applicants — Q2 MMXXVI</div>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+<script>
+  // Footer list rendering
+  function renderFooterLists() {
+    const dict = window.AGH_I18N[window.AGH_LANG].footer;
+    const fill = (id, items) => {
+      const ul = document.getElementById(id);
+      ul.innerHTML = items.map(t => `<li><a href="#">${t}</a></li>`).join('');
+    };
+    fill('foot-structure', dict.structureItems);
+    fill('foot-legal',     dict.legalItems);
+    fill('foot-access',    dict.accessItems);
+  }
+  document.addEventListener('DOMContentLoaded', renderFooterLists);
+  // Re-render footer on lang change
+  const _set = window.AGH_setLang;
+  window.AGH_setLang = function(l) { _set(l); renderFooterLists(); };
+
+  // Hero image switcher
+  const heroImg = document.getElementById('hero-img');
+  const stored = localStorage.getItem('agh_hero');
+  if (stored) heroImg.src = stored;
+  document.querySelectorAll('#hero-switcher button').forEach(b => {
+    b.addEventListener('click', () => {
+      const src = b.dataset.hero;
+      heroImg.src = src;
+      localStorage.setItem('agh_hero', src);
+      document.querySelectorAll('#hero-switcher button').forEach(x => x.style.borderColor = 'rgba(255,255,255,0.2)');
+      b.style.borderColor = 'rgba(255,255,255,0.7)';
+    });
+  });
+
+  // Hero parallax / scroll-driven scale
+  const heroV = document.querySelector('.hero-v');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y < 800 && heroV) {
+      const scale = 1 + Math.min(y / 1500, 0.4);
+      const op = Math.max(1 - y / 600, 0);
+      heroV.style.transform = `scale(${scale})`;
+      heroV.style.opacity = op;
+    }
+  }, { passive: true });
+</script>
+</body>
+</html>

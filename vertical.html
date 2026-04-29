@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vertical · All Global Holding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-brand">
+    <span class="mark">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M3 4 L12 20 L21 4" stroke="url(#vg)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <defs><linearGradient id="vg" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#888"/></linearGradient></defs>
+      </svg>
+    </span>
+    <span>All Global Holding</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html#ecosystem" data-i18n="nav.ecosystem">Ecosystem</a>
+    <a href="index.html#manifesto" data-i18n="nav.manifesto">Manifesto</a>
+    <a href="index.html#footer" data-i18n="nav.structure">Structure</a>
+  </div>
+  <div style="display:flex; gap:12px; align-items:center">
+    <div class="lang-toggle">
+      <button data-lang="en">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <a href="#" class="nav-cta" data-open-modal data-i18n="nav.access">Private Access</a>
+  </div>
+</nav>
+
+<section class="sub-hero" id="sub-hero">
+  <div class="container">
+    <a href="index.html" class="sub-back">
+      <span>←</span>
+      <span data-i18n="sub.back">All Global Holding</span>
+    </a>
+    <div class="sub-hero-grid" style="margin-top:48px">
+      <div class="reveal">
+        <div class="v-prefix serif" style="font-style:italic; color: var(--muted); font-size:18px; margin-bottom:8px">V—</div>
+        <h1 class="serif"><span class="accent" id="v-name">Trust</span></h1>
+        <p class="lede" id="v-desc">Structures, legal architecture and protected ownership systems.</p>
+        <p style="font-size:14px; color: var(--muted); line-height:1.65; max-width:520px" id="v-long"></p>
+        <div style="display:flex; gap:14px; margin-top:32px">
+          <button class="btn btn-primary" data-open-modal>
+            <span data-i18n="sub.cta">Request Private Access</span>
+            <span class="arrow">→</span>
+          </button>
+        </div>
+        <div class="meta-row">
+          <div>
+            <span data-i18n="sub.meta1">Status</span>
+            <strong data-i18n="sub.meta1v">Operational</strong>
+          </div>
+          <div>
+            <span data-i18n="sub.meta2">Jurisdiction</span>
+            <strong data-i18n="sub.meta2v">Global Structure</strong>
+          </div>
+          <div>
+            <span data-i18n="sub.meta3">Access</span>
+            <strong data-i18n="sub.meta3v">Institutional</strong>
+          </div>
+        </div>
+      </div>
+      <div class="sub-hero-img reveal">
+        <img id="v-img" src="assets/v-trust.jpg" alt="Vertical mark" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding:0">
+  <div class="container" style="padding-top:80px; padding-bottom:48px">
+    <div class="eyebrow reveal" data-i18n="sub.pillars">Operating Pillars</div>
+  </div>
+  <div class="sub-pillars reveal">
+    <div class="pillar">
+      <div class="num">i.</div>
+      <h4 class="serif" id="p1-t">Architecture</h4>
+      <p id="p1-d">A structure designed before any product — the foundation on which capital, technology and trust operate together.</p>
+    </div>
+    <div class="pillar">
+      <div class="num">ii.</div>
+      <h4 class="serif" id="p2-t">Execution</h4>
+      <p id="p2-d">Systems built to perform under institutional load — operational, transactional and reviewable end-to-end.</p>
+    </div>
+    <div class="pillar">
+      <div class="num">iii.</div>
+      <h4 class="serif" id="p3-t">Sovereignty</h4>
+      <p id="p3-d">Control retained by the participant — by design, by structure, and by jurisdiction.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-mark serif">All Global Holding</div>
+        <div class="foot-tag" data-i18n="footer.tag"></div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.structure">Structure</h4>
+        <ul id="foot-structure"></ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.legal">Legal</h4>
+        <ul id="foot-legal"></ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.access">Access</h4>
+        <ul id="foot-access"></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="footer.copy">© MMXXVI All Global Holding LLC.</span>
+      <span>Global · Institutional · Private</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" data-modal>
+  <div class="modal">
+    <button class="modal-close" data-close-modal aria-label="Close">×</button>
+    <div class="eyebrow" data-i18n="modal.eyebrow">Private Access</div>
+    <h3 class="serif" data-i18n="modal.title">By invitation only.</h3>
+    <p data-i18n="modal.body"></p>
+    <div class="field"><span data-i18n="modal.f1"></span><span data-i18n="modal.f1v"></span></div>
+    <div class="field"><span data-i18n="modal.f2"></span><span data-i18n="modal.f2v"></span></div>
+    <div class="field"><span data-i18n="modal.f3"></span><span data-i18n="modal.f3v"></span></div>
+    <div class="modal-actions">
+      <button class="btn btn-primary"><span data-i18n="modal.cta"></span> <span class="arrow">→</span></button>
+      <button class="btn btn-ghost" data-close-modal data-i18n="modal.cancel"></button>
+    </div>
+    <div class="pending" style="margin-top:24px" data-i18n="modal.pending"></div>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+<script>
+  const VERTICALS = {
+    defi: {
+      img: 'assets/v-defi.jpg',
+      color: 'var(--c-defi)',
+      name: { en: 'DeFi', es: 'DeFi' },
+      desc: { en: 'Digital money movement, wallet infrastructure and non-custodial capital control.',
+              es: 'Movimiento de dinero digital, infraestructura de wallets y control de capital no-custodio.' },
+      long: { en: 'A capital layer where ownership and movement remain with the participant — by cryptographic structure, not by counterparty trust. Wallets, settlement and treasury systems engineered for institutional and sovereign use.',
+              es: 'Una capa de capital donde la propiedad y el movimiento permanecen con el participante — por estructura criptográfica, no por confianza en una contraparte. Wallets, liquidación y tesorería para uso institucional y soberano.' },
+      pillars: {
+        en: [['Self-Custody', 'Non-custodial wallets and treasury controls — keys remain with the participant.'],
+             ['Settlement',   'Programmable rails for cross-border value movement at institutional scale.'],
+             ['Compliance',   'Reviewable, auditable transactional architecture — sovereignty without opacity.']],
+        es: [['Auto-Custodia', 'Wallets y tesorería no-custodios — las llaves permanecen con el participante.'],
+             ['Liquidación',   'Rieles programables para movimiento de valor transfronterizo a escala institucional.'],
+             ['Cumplimiento',  'Arquitectura transaccional revisable y auditable — soberanía sin opacidad.']]
+      }
+    },
+    pay: {
+      img: 'assets/v-pay.jpg', color: 'var(--c-pay)',
+      name: { en: 'Pay', es: 'Pay' },
+      desc: { en: 'Payments, collection systems and transactional architecture.',
+              es: 'Pagos, sistemas de cobro y arquitectura transaccional.' },
+      long: { en: 'Transactional infrastructure built for operators — collection, payout and reconciliation engineered as a single architecture across rails, jurisdictions and currencies.',
+              es: 'Infraestructura transaccional para operadores — cobro, pago y reconciliación diseñados como una sola arquitectura entre rieles, jurisdicciones y monedas.' },
+      pillars: {
+        en: [['Collection', 'Multi-rail payment acceptance — card, bank, on-chain — surfaced as a single ledger.'],
+             ['Payout',     'Programmable disbursement to operators, partners and participants worldwide.'],
+             ['Reconciliation', 'Real-time clearing and audit-grade reporting across the entire transaction surface.']],
+        es: [['Cobro',           'Aceptación de pagos multi-riel — tarjeta, banco, on-chain — en un solo libro.'],
+             ['Desembolso',      'Pago programable a operadores, socios y participantes globalmente.'],
+             ['Reconciliación',  'Compensación en tiempo real y reportes con grado de auditoría en toda la superficie.']]
+      }
+    },
+    trust: {
+      img: 'assets/v-trust.jpg', color: 'var(--c-trust)',
+      name: { en: 'Trust', es: 'Trust' },
+      desc: { en: 'Structures, legal architecture and protected ownership systems.',
+              es: 'Estructuras, arquitectura legal y sistemas de propiedad protegida.' },
+      long: { en: 'Trust as infrastructure: legal vehicles, custody arrangements and ownership structures designed before any operational system is built. The architectural backbone of the holding.',
+              es: 'La confianza como infraestructura: vehículos legales, arreglos de custodia y estructuras de propiedad diseñados antes que cualquier sistema operativo. Espina dorsal del holding.' },
+      pillars: {
+        en: [['Legal Architecture', 'Cross-jurisdictional vehicles engineered for permanence and protection.'],
+             ['Custody',            'Asset and key custody under institutional review and dual-control.'],
+             ['Ownership',          'Verifiable, transferable, defensible — by paper and by protocol.']],
+        es: [['Arquitectura Legal', 'Vehículos transjurisdiccionales diseñados para permanencia y protección.'],
+             ['Custodia',           'Custodia de activos y llaves bajo revisión institucional y doble control.'],
+             ['Propiedad',          'Verificable, transferible, defendible — en papel y en protocolo.']]
+      }
+    },
+    living: {
+      img: 'assets/v-living.jpg', color: 'var(--c-living)',
+      name: { en: 'Living', es: 'Living' },
+      desc: { en: 'Fractional ownership, real estate access and asset participation.',
+              es: 'Propiedad fraccional, acceso inmobiliario y participación en activos.' },
+      long: { en: 'Real ownership of real assets, fractionalized without dilution. Residences, hospitality and yield-bearing real estate structured for distributed participants.',
+              es: 'Propiedad real de activos reales, fraccionada sin dilución. Residencias, hospitalidad e inmuebles de rendimiento estructurados para participantes distribuidos.' },
+      pillars: {
+        en: [['Fractional Title', 'On-chain title with off-chain enforceability — across jurisdictions.'],
+             ['Yield',            'Operating income from hospitality and rental — distributed by structure.'],
+             ['Access',           'Use rights for participants — beyond pure financial exposure.']],
+        es: [['Título Fraccional', 'Título on-chain con exigibilidad off-chain — entre jurisdicciones.'],
+             ['Rendimiento',       'Ingreso operativo de hospitalidad y renta — distribuido por estructura.'],
+             ['Acceso',            'Derechos de uso para participantes — más allá de la exposición financiera.']]
+      }
+    },
+    experiences: {
+      img: 'assets/v-experiences.jpg', color: 'var(--c-experiences)',
+      name: { en: 'Experiences', es: 'Experiences' },
+      desc: { en: 'Travel, hospitality, events and premium access experiences.',
+              es: 'Viajes, hospitalidad, eventos y experiencias de acceso premium.' },
+      long: { en: 'A curated layer where capital becomes presence — flights, stays, events and access engineered for participants of the holding.',
+              es: 'Una capa curada donde el capital se convierte en presencia — vuelos, estadías, eventos y acceso para los participantes del holding.' },
+      pillars: {
+        en: [['Travel',       'Premium itineraries and private aviation — by invitation.'],
+             ['Hospitality',  'Curated residences and hotels across the global structure.'],
+             ['Events',       'Cultural, financial and strategic gatherings — closed-door access.']],
+        es: [['Viajes',       'Itinerarios premium y aviación privada — por invitación.'],
+             ['Hospitalidad', 'Residencias y hoteles curados en toda la estructura global.'],
+             ['Eventos',      'Encuentros culturales, financieros y estratégicos — acceso reservado.']]
+      }
+    },
+    momentum: {
+      img: 'assets/v-momentum.jpg', color: 'var(--c-momentum)',
+      name: { en: 'Momentum', es: 'Momentum' },
+      desc: { en: 'AI app factory, SaaS systems and operational acceleration.',
+              es: 'Fábrica de apps con IA, sistemas SaaS y aceleración operativa.' },
+      long: { en: 'The internal engine — AI-driven product development, SaaS scaffolds and operational tooling that accelerate every other vertical of the holding.',
+              es: 'El motor interno — desarrollo de producto con IA, esqueletos SaaS y herramientas operativas que aceleran cada vertical del holding.' },
+      pillars: {
+        en: [['App Factory', 'Modular AI-assisted product development at portfolio scale.'],
+             ['SaaS',        'Operational tooling productized for partners and operators.'],
+             ['Acceleration','Internal velocity made externally available — by selection.']],
+        es: [['Fábrica',     'Desarrollo modular de producto con IA a escala de portafolio.'],
+             ['SaaS',        'Herramientas operativas productizadas para socios y operadores.'],
+             ['Aceleración', 'Velocidad interna disponible externamente — por selección.']]
+      }
+    },
+    urmah: {
+      img: 'assets/v-urmah.jpg', color: 'var(--c-urmah)',
+      name: { en: 'Úrmah', es: 'Úrmah' },
+      desc: { en: 'Tickets, production support and event operational structure.',
+              es: 'Boletería, soporte de producción y estructura operativa de eventos.' },
+      long: { en: 'The production layer — ticketing, on-site operations and event infrastructure for cultural and institutional gatherings under the holding.',
+              es: 'La capa de producción — boletería, operación in-situ e infraestructura de eventos para encuentros culturales e institucionales del holding.' },
+      pillars: {
+        en: [['Ticketing',    'Verifiable, anti-fraud ticketing infrastructure.'],
+             ['Production',   'On-site operational support engineered for premium events.'],
+             ['Logistics',    'Movement of audiences, talent and equipment as a single operation.']],
+        es: [['Boletería',    'Infraestructura de boletería verificable y anti-fraude.'],
+             ['Producción',   'Soporte operativo in-situ para eventos premium.'],
+             ['Logística',    'Movimiento de audiencias, talento y equipo como una sola operación.']]
+      }
+    },
+    trading: {
+      img: 'assets/v-trading.jpg', color: 'var(--c-trading)',
+      name: { en: 'Trading', es: 'Trading' },
+      desc: { en: 'AI-assisted trading systems and strategic capital execution.',
+              es: 'Sistemas de trading asistidos por IA y ejecución estratégica de capital.' },
+      long: { en: 'Discretionary and systematic execution — strategy design, AI-assisted signal review and capital deployment under institutional oversight.',
+              es: 'Ejecución discrecional y sistemática — diseño de estrategia, revisión de señales asistida por IA y despliegue de capital bajo supervisión institucional.' },
+      pillars: {
+        en: [['Strategy',  'Designed, reviewed and stress-tested before any capital is deployed.'],
+             ['Execution', 'AI-assisted signal review with institutional oversight on every trade.'],
+             ['Custody',   'Capital remains structurally protected throughout execution.']],
+        es: [['Estrategia','Diseñada, revisada y probada antes de desplegar capital.'],
+             ['Ejecución', 'Revisión de señales con IA bajo supervisión institucional en cada trade.'],
+             ['Custodia',  'El capital permanece estructuralmente protegido durante la ejecución.']]
+      }
+    }
+  };
+
+  function getParam(name) {
+    const m = new URL(location.href).searchParams.get(name);
+    return m;
+  }
+
+  function renderVertical() {
+    const key = getParam('v') || 'trust';
+    const v = VERTICALS[key] || VERTICALS.trust;
+    const lang = window.AGH_LANG;
+    document.documentElement.style.setProperty('--c', v.color);
+    document.getElementById('v-name').textContent = v.name[lang];
+    document.getElementById('v-name').style.color = v.color;
+    document.getElementById('v-desc').textContent = v.desc[lang];
+    document.getElementById('v-long').textContent = v.long[lang];
+    document.getElementById('v-img').src = v.img;
+    document.title = `V—${v.name.en} · All Global Holding`;
+    const p = v.pillars[lang];
+    document.getElementById('p1-t').textContent = p[0][0];
+    document.getElementById('p1-d').textContent = p[0][1];
+    document.getElementById('p2-t').textContent = p[1][0];
+    document.getElementById('p2-d').textContent = p[1][1];
+    document.getElementById('p3-t').textContent = p[2][0];
+    document.getElementById('p3-d').textContent = p[2][1];
+    document.querySelectorAll('.pillar .num').forEach(el => el.style.color = v.color);
+  }
+
+  function renderFooterLists() {
+    const dict = window.AGH_I18N[window.AGH_LANG].footer;
+    const fill = (id, items) => {
+      const ul = document.getElementById(id);
+      if (ul) ul.innerHTML = items.map(t => `<li><a href="#">${t}</a></li>`).join('');
+    };
+    fill('foot-structure', dict.structureItems);
+    fill('foot-legal',     dict.legalItems);
+    fill('foot-access',    dict.accessItems);
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    renderVertical();
+    renderFooterLists();
+  });
+
+  const _set = window.AGH_setLang;
+  window.AGH_setLang = function(l) { _set(l); renderVertical(); renderFooterLists(); };
+</script>
+</body>
+</html>
